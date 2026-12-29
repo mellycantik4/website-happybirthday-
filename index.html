@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7eee5">
+  <title>A Little Birthday Letter ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <main>
+    <section class="lock-screen" id="lockScreen">
+      <div class="lock-card">
+        <div class="tiny-flower">✿</div>
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <h1>Someone<br><em>special</em> is celebrating.</h1>
+        <p class="muted">Ada sebuah surat kecil yang menunggumu.<br>Masukkan password untuk membukanya.</p>
+        <form id="passwordForm">
+          <input id="passwordInput" type="password" inputmode="numeric" maxlength="4" placeholder="DDMM" aria-label="Password tanggal dan bulan">
+          <button class="primary-btn" type="submit">Buka kejutan ♡</button>
+        </form>
+        <p class="hint" id="passwordHint">Petunjuk: tanggal dan bulan hari ini.</p>
+        <p class="error" id="passwordError" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <div id="birthdaySite" class="hidden">
+      <header class="topbar">
+        <span>✿ A LITTLE BIRTHDAY CORNER</span>
+        <button id="musicButton" class="music-btn" type="button">♫ Musik</button>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">TODAY IS YOUR DAY</p>
+          <h1>Happy<br><em>Birthday!</em></h1>
+          <p class="hero-line">Hari ini, dunia punya satu alasan tambahan untuk merayakan: kamu. ♡</p>
+          <a class="primary-btn link-btn" href="#letter">Baca surat kecil ↓</a>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-tape"></div>
+          <img src="ifah cantik.jpeg" alt="Foto kenangan ulang tahun" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder"><span>📷</span><b>Tempat foto kenangan</b><small>Simpan fotomu dengan nama<br><code>foto-ulangtahun.jpg</code></small></div>
+          <span class="photo-caption">a lovely little memory</span>
+        </div>
+        <div class="sparkle s1">✧</div><div class="sparkle s2">✦</div>
+      </section>
+
+      <section class="countdown-note">
+        <span class="count-icon">🎂</span>
+        <div><b>Birthday reminder</b><p>Hari ini kamu boleh menerima banyak doa, tawa, dan hal-hal baik. Jangan lupa menikmatinya, ya!</p></div>
+      </section>
+
+      <section class="section" id="letter">
+        <p class="eyebrow">01 — A LETTER FOR YOU</p>
+        <h2>Untuk seseorang<br><em>yang berharga.</em></h2>
+        <div class="letter-paper">
+          <div class="letter-stamp">♡</div>
+          <p>Halo, manusia baik!</p>
+          <p>Selamat ulang tahun. Semoga hari ini menjadi jeda yang menyenangkan di tengah segala kesibukanmu. Semoga kamu bisa melihat kembali perjalanan yang sudah dilewati dan menyadari bahwa setiap langkah kecilmu tetap berarti.</p>
+          <p>Terima kasih sudah bertahan, belajar, mencoba lagi, dan tetap menjadi dirimu sendiri. Kamu tidak harus selalu terlihat kuat, tidak harus selalu punya jawaban, dan tidak perlu membandingkan perjalananmu dengan siapa pun.</p>
+          <p>Kalau ada hari-hari yang terasa berat, semoga kamu selalu punya tempat untuk beristirahat, orang-orang yang mau mendengarkan, dan keberanian untuk meminta bantuan. Semoga kamu juga tidak lupa memberi kebaikan kepada dirimu sendiri.</p>
+          <p>Di usia yang baru ini, semoga semakin banyak hal sederhana yang membuatmu bahagia: percakapan hangat, kabar baik yang tidak disangka, buku atau lagu yang terasa seperti rumah, serta kesempatan untuk melakukan hal-hal yang kamu cintai.</p>
+          <p class="signature">Dengan doa dan hangat yang tulus,<br><em>someone who wishes you well ♡</em></p>
+        </div>
+      </section>
+
+      <section class="section wish-section">
+        <p class="eyebrow">02 — LITTLE PRAYERS</p>
+        <h2>Doa-doa kecil<br><em>untuk langkahmu.</em></h2>
+        <div class="wish-grid">
+          <article class="wish-card"><span>🌱</span><h3>Tentang dirimu</h3><p>Semoga kamu terus bertumbuh tanpa kehilangan kelembutan hati. Semoga kamu semakin mengenal diri dan menghargai prosesmu sendiri.</p></article>
+          <article class="wish-card"><span>☀️</span><h3>Tentang bahagia</h3><p>Semoga hari-harimu dipenuhi ketenangan, tawa yang lepas, kesehatan, dan orang-orang yang tulus mendukungmu.</p></article>
+          <article class="wish-card"><span>🧭</span><h3>Tentang masa depan</h3><p>Semoga jalan yang kamu tempuh dimudahkan. Jika rencana berubah, semoga kamu tetap menemukan arah dan alasan untuk melangkah.</p></article>
+          <article class="wish-card"><span>🤍</span><h3>Tentang harapan</h3><p>Semoga doa-doa baik yang belum terucap menemukan waktunya. Semoga yang kamu usahakan membawa kebaikan.</p></article>
+        </div>
+      </section>
+
+      <section class="section games-section" id="games">
+        <p class="eyebrow">03 — BIRTHDAY PLAYGROUND</p>
+        <h2>Sudah tiup lilin?<br><em>Sekarang waktunya main!</em></h2>
+        <div class="tabs">
+          <button class="tab active" data-tab="candle">🕯️ Tiup lilin</button>
+          <button class="tab" data-tab="quiz">😜 Kuis ultah</button>
+          <button class="tab" data-tab="memory">🃏 Memory</button>
+          <button class="tab" data-tab="fortune">🎁 Pesan hoki</button>
+        </div>
+
+        <div class="game-card" id="candleGame">
+          <span class="game-label">MINI GAME 01</span>
+          <h3>Make a wish!</h3>
+          <p>Tekan tombolnya untuk meniup lilin virtual. Jangan lupa ucapkan harapan baik dalam hati.</p>
+          <div class="cake" id="cake">
+            <div class="candles"><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span></div>
+            <div class="cake-top"></div><div class="cake-body"><span>HAPPY<br>BIRTHDAY</span></div><div class="cake-plate"></div>
+          </div>
+          <button class="primary-btn" id="blowButton">Tiup lilinnya! 💨</button>
+          <p class="game-result" id="candleResult">Tiga lilin kecil, satu harapan besar. ✨</p>
+          <button class="soft-btn" id="relightButton">Nyalakan lagi</button>
+        </div>
+
+        <div class="game-card hidden" id="quizGame">
+          <span class="game-label">MINI GAME 02</span>
+          <h3>Birthday quiz!</h3>
+          <p>Jawab pertanyaan receh ini. Tidak ada jawaban yang bikin ulang tahunmu gagal, tenang. 😆</p>
+          <div class="quiz-progress" id="quizProgress">Pertanyaan 1 dari 4</div>
+          <div class="quiz-question" id="quizQuestion"></div>
+          <div class="answers" id="quizAnswers"></div>
+          <p class="game-result" id="quizResult" aria-live="polite"></p>
+          <button class="primary-btn" id="quizNext" disabled>Berikutnya →</button>
+        </div>
+
+        <div class="game-card hidden" id="memoryGame">
+          <span class="game-label">MINI GAME 03</span>
+          <h3>Find the birthday pairs!</h3>
+          <p>Temukan empat pasang simbol ulang tahun. Seberapa kuat ingatanmu hari ini?</p>
+          <div class="memory-grid" id="memoryGrid"></div>
+          <p class="game-result" id="memoryResult">Pasangan ditemukan: 0 dari 4</p>
+          <button class="soft-btn" id="memoryReset">Acak ulang ↻</button>
+        </div>
+
+        <div class="game-card hidden" id="fortuneGame">
+          <span class="game-label">MINI GAME 04</span>
+          <h3>Pick a little surprise!</h3>
+          <p>Pilih satu hadiah kecil. Ada pesan manis yang mungkin ingin kamu dengar hari ini.</p>
+          <div class="gift-row">
+            <button class="gift" data-gift="0" aria-label="Hadiah pertama">🎁</button>
+            <button class="gift" data-gift="1" aria-label="Hadiah kedua">🎀</button>
+            <button class="gift" data-gift="2" aria-label="Hadiah ketiga">💝</button>
+          </div>
+          <p class="game-result" id="fortuneResult">Pilih satu, jangan intip punya sebelah. Hehe.</p>
+          <button class="soft-btn" id="fortuneReset">Pilih hadiah lagi</button>
+        </div>
+      </section>
+
+      <section class="section fun-section">
+        <p class="eyebrow">04 — IMPORTANT BIRTHDAY RULES</p>
+        <h2>Peraturan hari ini<br><em>agak tidak masuk akal.</em></h2>
+        <div class="rules">
+          <p>📌 Wajib menerima ucapan baik tanpa berkata “ah, biasa aja”.</p>
+          <p>📌 Boleh makan sesuatu yang disukai dan menikmati hari dengan santai.</p>
+          <p>📌 Dilarang keras meremehkan pencapaian diri sendiri.</p>
+          <p>📌 Kalau ada yang bilang tambah tua, jawab: “tambah berpengalaman!” 😌</p>
+          <p>📌 Hari ini harus ada minimal satu momen yang ingin dikenang.</p>
+        </div>
+        <button class="primary-btn" id="randomJoke">Kasih aku jokes ultah 🤡</button>
+        <p class="joke-box" id="jokeBox">Klik tombolnya untuk mendapatkan humor receh.</p>
+      </section>
+
+      <section class="closing">
+        <div class="closing-flower">✿</div>
+        <p class="eyebrow">A FINAL LITTLE NOTE</p>
+        <h2>May life be<br><em>gentle with you.</em></h2>
+        <p>Selamat bertambah usia. Semoga langkahmu selalu ditemani kesehatan, hati yang lapang, rezeki yang baik, ilmu yang bermanfaat, dan orang-orang yang membawa ketenangan.</p>
+        <p>Semoga kamu diberi kekuatan saat menghadapi hal yang sulit, kebijaksanaan saat menentukan pilihan, dan keberanian untuk mengejar cita-cita. Semoga hal-hal yang baik mendekat, yang tidak baik dijauhkan, dan setiap proses mengantarkanmu pada versi diri yang semakin bijaksana.</p>
+        <p>Terima kasih sudah hadir di dunia ini. Jangan terburu-buru menjadi sempurna. Tumbuhlah dengan bahagia, satu hari demi satu hari.</p>
+        <div class="hug">🫂</div>
+        <h3>Sending you the warmest hug!</h3>
+        <p class="closing-small">A hug for the days you feel strong,<br>and an extra one for the days you don't.</p>
+        <div class="final-sign">With love, always ♡</div>
+      </section>
+      <footer>MADE WITH WARM WISHES · YOUR BIRTHDAY EDITION ✿</footer>
+    </div>
+  </main>
+  <audio id="birthdayMusic" loop preload="none" src="RAIM LAODE - PADA HATI YANG MANA (OFFICIAL LYRIC VIDEO).mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
